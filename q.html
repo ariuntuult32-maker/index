@@ -1,0 +1,41 @@
+<htmlh>
+
+    <head>
+        <style>
+            . body {
+                background-color: #7dffa2;
+                padding: 27px;
+            }
+        </style>
+
+
+    </head>
+
+    <body>
+
+        <div class="nav">
+            <a href="хуудаснынэр.html">bodlogo 1</a>
+            <a href="хуудаснынэр.html">bodlogo 2</a>
+            <a href="хуудаснынэр.html">bodlogo 3</a>
+        </div>
+        <h3>3. Гараас k бүхэл тоо өгөгдсөн бол 4-йн цифрүүдийн нийлбэрийг ол.</h3>
+        <input type="number" id="too">
+        <button onclick="sam()">bodohton>
+            <p id="demo"></p>
+            </div>
+
+            <script>
+                function sam() {
+                    var k, sum = 0; k = Number(document.getElementById("too")).value;
+
+
+                    while (k > 4) {
+                        sum += k % 10;
+                        k = k / 10;
+                    }
+                    Window.alert = "tsifruudiin niilbeer " + sum;
+                }
+            </script>
+    </body>
+
+    </html>
